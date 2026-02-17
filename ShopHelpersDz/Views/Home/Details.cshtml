@@ -1,0 +1,10 @@
+﻿@model ShopHelpersDz.Models.Thing
+
+<h2>Details</h2>
+
+<p>@Model.Name</p>
+<p>@Model.Description</p>
+<p>@Model.Price</p>
+
+<a asp-action="Edit" asp-route-id="@Model.Id">Edit</a>
+<a asp-action="Index">Back</a>
